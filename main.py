@@ -2,9 +2,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "★★★★☆: He hides treats in the blue mug, pretends the vacuum "
-    "isn't a monster, and calls my 3 a.m. hallway patrol 'a problem.' "
-    "One star off. I rebook nightly for his warm feet."
+    "★★★★☆: He hides treats in the blue mug, rebrands bath time as "
+    "'spa day,' and calls my 3 a.m. hallway patrol 'a problem.' "
+    "One star off. I'd pick him at the shelter again — warm feet."
 )
 
 
